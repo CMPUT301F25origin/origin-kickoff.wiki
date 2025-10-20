@@ -23,6 +23,15 @@ See [Project Problem Description](https://ualberta-cmput301.github.io/projects/p
 
 ---
 
+## Project Part 2 Deliverables
+
+- [Product Backlog](https://github.com/orgs/CMPUT301F25origin/projects/1)
+- [User Interface Mockups](User-Interface-Mockups)
+- [Sequence Diagram](Sequence-Diagram)
+- [Object-Oriented Analysis](CRC-Cards)
+
+---
+
 ## Deliverables Navigation
 
 - [User Stories](User-Stories)
@@ -31,3 +40,4 @@ See [Project Problem Description](https://ualberta-cmput301.github.io/projects/p
 - [Project Timeline / Release Plan](Project-Timeline---Release-Plan)
 - [Work Distribution](Work-Distribution)
 - [UML Diagram](UML-Diagram)
+
