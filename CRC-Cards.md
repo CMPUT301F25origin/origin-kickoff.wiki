@@ -184,7 +184,7 @@
 | ------------------------------------------ | ------------------ |
 | Identify users by device ID                | ParticipantProfile |
 | Gate actions requiring a signed-in session | QRScanner          |
-| Support participant→organizer upgrade      | UserDataStore      |
+| Support participant(organizer upgrade)     | UserDataStore      |
 | Elevate organizer/admin roles              | AdminAccount       |
 
 ---
