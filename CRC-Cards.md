@@ -4,7 +4,7 @@
 
 ## Participant / Organizer / Admin
 
-### ParticipantProfile
+### Participant Profile
 
 | **Responsibilities**                                | **Collaborators**   |
 | --------------------------------------------------- | ------------------- |
