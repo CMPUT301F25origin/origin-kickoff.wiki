@@ -16,7 +16,7 @@
 
 ---
 
-### ParticipantEventActions
+### Participant Event Actions
 
 | **Responsibilities**                    | **Collaborators** |
 | --------------------------------------- | ----------------- |
@@ -28,7 +28,7 @@
 
 ---
 
-### OrganizerAccount
+### Organizer Account
 
 | **Responsibilities**                       | **Collaborators**  |
 | ------------------------------------------ | ------------------ |
@@ -40,7 +40,7 @@
 
 ---
 
-### OrganizerOperations
+### Organizer Operations
 
 | **Responsibilities**                       | **Collaborators**   |
 | ------------------------------------------ | ------------------- |
@@ -78,7 +78,7 @@
 
 ---
 
-### EventAccess
+### Event Access
 
 | **Responsibilities**                  | **Collaborators** |
 | ------------------------------------- | ----------------- |
@@ -98,7 +98,7 @@
 
 ---
 
-### WaitingList
+### Waiting List
 
 | **Responsibilities**                             | **Collaborators**        |
 | ------------------------------------------------ | ------------------------ |
@@ -123,7 +123,7 @@
 
 ## Services
 
-### LotteryService
+### Lottery Service
 
 | **Responsibilities**                             | **Collaborators**   |
 | ------------------------------------------------ | ------------------- |
@@ -134,7 +134,7 @@
 
 ---
 
-### LotteryRefillService
+### Lottery Refill Service
 
 | **Responsibilities**                         | **Collaborators**   |
 | -------------------------------------------- | ------------------- |
@@ -144,7 +144,7 @@
 
 ---
 
-### NotificationService
+### Notification Service
 
 | **Responsibilities**                               | **Collaborators**   |
 | -------------------------------------------------- | ------------------- |
@@ -156,7 +156,7 @@
 
 ---
 
-### QRScanner
+### QR Scanner
 
 | **Responsibilities**                      | **Collaborators** |
 | ----------------------------------------- | ----------------- |
@@ -189,7 +189,7 @@
 
 ---
 
-### ImageStorage
+### Image Storage
 
 | **Responsibilities**                         | **Collaborators**  |
 | -------------------------------------------- | ------------------ |
@@ -200,7 +200,7 @@
 
 ---
 
-### EventDataStore
+### Event Data Store
 
 | **Responsibilities**                               | **Collaborators**   |
 | -------------------------------------------------- | ------------------- |
@@ -212,7 +212,7 @@
 
 ---
 
-### UserDataStore
+### User Data Store
 
 | **Responsibilities**                             | **Collaborators**   |
 | ------------------------------------------------ | ------------------- |
@@ -237,7 +237,7 @@
 
 ## UI Activities&#x20;
 
-### EventListActivity
+### Event List Activity
 
 | **Responsibilities**                        | **Collaborators**   |
 | ------------------------------------------- | ------------------- |
@@ -248,7 +248,7 @@
 
 ---
 
-### EventDetailActivity
+### Event Detail Activity
 
 | **Responsibilities**                              | **Collaborators**     |
 | ------------------------------------------------- | --------------------- |
@@ -259,7 +259,7 @@
 
 ---
 
-### ProfileActivity
+### Profile Activity
 
 | **Responsibilities**                 | **Collaborators**     |
 | ------------------------------------ | --------------------- |
@@ -270,7 +270,7 @@
 
 ---
 
-### OrganizerDashboardActivity
+### Organizer Dashboard Activity
 
 | **Responsibilities**                      | **Collaborators**   |
 | ----------------------------------------- | ------------------- |
@@ -281,7 +281,7 @@
 
 ---
 
-### QRScanActivity
+### QR Scan Activity
 
 | **Responsibilities**                       | **Collaborators** |
 | ------------------------------------------ | ----------------- |
@@ -293,7 +293,7 @@
 
 ## Controllers&#x20;
 
-### EventController
+### Event Controller
 
 | **Responsibilities**             | **Collaborators** |
 | -------------------------------- | ----------------- |
@@ -304,7 +304,7 @@
 
 ---
 
-### WaitingListController
+### Waiting List Controller
 
 | **Responsibilities**                    | **Collaborators**   |
 | --------------------------------------- | ------------------- |
@@ -315,7 +315,7 @@
 
 ---
 
-### LotteryController
+### Lottery Controller
 
 | **Responsibilities**             | **Collaborators**    |
 | -------------------------------- | -------------------- |
@@ -326,7 +326,7 @@
 
 ---
 
-### ParticipantController
+### Participant Controller
 
 | **Responsibilities**             | **Collaborators**   |
 | -------------------------------- | ------------------- |
