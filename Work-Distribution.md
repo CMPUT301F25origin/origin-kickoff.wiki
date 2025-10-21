@@ -13,7 +13,7 @@ This page outlines the **team responsibilities and contributions** for each proj
 | **UI / UML Diagrams** | Created initial UI mockups and UML diagrams to visualize app structure and layout. | Sargundeep Singh |
 | **Sequence Diagrams** | Drew sequence diagrams to show important user interactions and system flows. | Gurmannpreet |
 | **Wiki Setup** | Set up the GitHub Wiki and organized all Part 2 pages (Home, User Stories, UI, Timeline, Glossary, Work Distribution, etc.). | Karan Brar |
-| **CRC Cards** | Identified key classes, their responsibilities, and collaborators using CRC card methodology. | Ranbir Singh, Anhad Singh |
+| **CRC Cards** | Identified key classes, their responsibilities, and collaborators using CRC card methodology. | Ranbir Singh, Anhad Singh Sarna|
 
 
 ---
