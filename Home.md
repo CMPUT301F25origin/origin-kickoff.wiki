@@ -35,7 +35,11 @@ See [Project Problem Description](https://ualberta-cmput301.github.io/projects/p
 ## Deliverables Navigation
 
 - [User Stories](User-Stories)
+- [Product Backlog](https://github.com/orgs/CMPUT301F25origin/projects/1)
 - [User Interface Mockups](User-Interface-Mockups)
+- [Sequence Diagram](Sequence-Diagram)
+- [Object-Oriented Analysis](CRC-Cards)
+- [RDBMS Schema](RDBMS-Schema)
 - [Glossary](Glossary)
 - [Project Timeline / Release Plan](Project-Timeline---Release-Plan)
 - [Work Distribution](Work-Distribution)
