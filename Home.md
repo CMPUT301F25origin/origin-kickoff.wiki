@@ -10,7 +10,7 @@ This Android app uses a **lottery system** to make community event sign-ups fair
 
 - Amitoj Singh 
 - Sargundeep Singh 
-- Gurmannpreet Singh
+- Gurmanpreet Tiwana
 - Karan Brar 
 - Ranbir Singh 
 - Anhad Singh
@@ -32,6 +32,12 @@ See [Project Problem Description](https://ualberta-cmput301.github.io/projects/p
 
 ---
 
+## Project Part 3 Deliverables
+
+- Everything from Part 2, updated
+
+---
+
 ## Deliverables Navigation
 
 - [User Stories](User-Stories)
@@ -41,7 +47,6 @@ See [Project Problem Description](https://ualberta-cmput301.github.io/projects/p
 - [Object-Oriented Analysis](CRC-Cards)
 - [RDBMS Schema](RDBMS-Schema)
 - [Glossary](Glossary)
-- [Project Timeline / Release Plan](Project-Timeline---Release-Plan)
 - [Work Distribution](Work-Distribution)
 - [UML Diagram](UML-Diagram)
 
