@@ -36,7 +36,7 @@ This page outlines the **team responsibilities and contributions** for each proj
 | Task | Description | Responsible Member(s) |
 |------|-------------|-------------------------|
 | **Testing & Test Case Design** | Wrote unit/integration test cases for core features (event join/leave, notifications, organizer flows) and verified behaviour against user stories. | **Anhad Singh Sarna & Sargundeep Singh** |
-| **Wiki Maintenance / Change Tracking** | Kept the GitHub Wiki up to date with new features (admin panel), updated sequence/UML links, and documented mid-project changes. | **Sargundeep Singh** |
+| **Wiki Maintenance / Change Tracking** | Kept the GitHub Wiki up to date with new features (admin panel), updated sequence/UML links, and documented mid-project changes. | **Ranbir Singh, Sargundeep Singh** |
 | **Javadocs & Event Filtering** | Documented public methods/classes with Javadoc, especially for admin modules; implemented / refined admin modules. | **Amitoj Singh, Gurmanpreet Tiwana** |
 | **UI Implementation** | Built major app UI screens based on earlier mockups for admin view and wired them to Firebase-backed data + helper functions. | **Amitoj Singh, Karan Brar** |
 | **User Interface & Notifications Module** | Implemented main user-facing interface (admin view), dashboard, event list view, log access to notifications as admins. | **Amitoj Singh, Karan Brar** |
