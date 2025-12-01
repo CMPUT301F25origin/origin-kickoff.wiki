@@ -38,6 +38,11 @@ See [Project Problem Description](https://ualberta-cmput301.github.io/projects/p
 
 ---
 
+## Project Part 4 Deliverables
+
+- Everything from Part 3, updated
+
+---
 ## Deliverables Navigation
 
 - [User Stories](User-Stories)
