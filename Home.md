@@ -40,7 +40,14 @@ See [Project Problem Description](https://ualberta-cmput301.github.io/projects/p
 
 ## Project Part 4 Deliverables
 
-- Everything from Part 3, updated
+- Code Base of Prototype
+- Code Documentation
+- Test Cases
+- Object-Oriented Design
+- Product Backlog
+- User Interface Mockups and Storyboard
+- Sprint Planning and Reviews
+- Demonstration
 
 ---
 ## Deliverables Navigation
